@@ -1,0 +1,11 @@
+DataDirectory "C:/Users/NSC Info/Downloads/networks security/Network-Security-Labs/Lab01-Network/challenge 5/tor_data"
+
+SocksPort 0
+
+Log notice stdout
+
+HiddenServiceDir "C:/Users/NSC Info/Downloads/networks security/Network-Security-Labs/Lab01-Network/challenge 5/onion_service"
+
+HiddenServicePort 80 127.0.0.1:8080
+
+HiddenServiceVersion 3

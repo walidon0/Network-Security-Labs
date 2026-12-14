@@ -1,0 +1,26 @@
+# Private keys and credentials
+*.key
+*.pem
+*.p12
+*.pfx
+course.auth
+hs_ed25519_secret_key
+
+# Session data
+cookies.txt
+
+# Flags
+flag.txt
+
+# Tor private data and executables
+onion_service/
+tor_data/
+tor/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
