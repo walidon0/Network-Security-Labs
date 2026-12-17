@@ -41,9 +41,11 @@ Network-Security-Labs/
 ├── Lab02-Network-Traffic-Analysis/
 │   │
 │   ├── challenge 1/
+│   │   ├── capture-7.pcap
 │   │   └── README.md
 │   │
 │   └── challenge 2/
+│       ├── capture-7.pcap
 │       └── README.md
 │
 ├── Lab04-Bluetooth-LE/
