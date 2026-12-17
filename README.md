@@ -48,6 +48,18 @@ Network-Security-Labs/
 │       ├── capture-7.pcap
 │       └── README.md
 │
+├── Lab03-Wireless-Security/
+│   ├── challenge 1/
+│   │   ├── capture-7.pcap
+│   │   ├── crack_wifi.py
+│   │   ├── decrypt_wifi.py
+│   │   └── README.md
+│   └── challenge 2/
+│       ├── capture-7.pcap
+│       ├── expense-form.txt
+│       ├── recover_krack.py
+│       └── README.md
+│
 ├── Lab04-Bluetooth-LE/
 │   ├── challenge 1/
 │   │   ├── lab04_challenge1.py
@@ -162,6 +174,22 @@ The analysis focuses on:
 
 [Read Challenge 2 documentation](Lab02-Network-Traffic-Analysis/challenge%202/README.md)
 
+## Lab 03 – Wireless Security
+
+This laboratory covers WPA2-Personal passphrase recovery, CCMP traffic analysis, and the KRACK key reinstallation vulnerability.
+
+### Challenge 1: Crack the Office Wi-Fi
+
+Analysis of the `Acme-WiFi` capture to verify the constrained passphrase against a captured WPA2 handshake and locate the employee's intranet flag.
+
+[Read Challenge 1 documentation](Lab03-Wireless-Security/challenge%201/README.md)
+
+### Challenge 2: Key Reinstallation (KRACK)
+
+Analysis of repeated CCMP packet numbers to use the public expense form as known plaintext and recover a later login request without cracking the WPA2 passphrase.
+
+[Read Challenge 2 documentation](Lab03-Wireless-Security/challenge%202/README.md)
+
 ## Lab 04 – Bluetooth Low Energy
 
 This laboratory covers BLE capture analysis and a custom smart-lock command protocol.
@@ -190,7 +218,10 @@ Analysis of a BLE capture to recover a custom command frame and key, followed by
 - TCP timestamp fingerprinting
 - JA4 TLS fingerprinting
 - Bluetooth Low Energy (BLE)
+- WPA2-Personal and CCMP
+- KRACK key reinstallation and nonce reuse
 - Wireshark and packet analysis
+- TShark field export and known-plaintext XOR analysis
 - Multithreading and synchronization
 - JSON
 - SHA-256
@@ -223,6 +254,11 @@ Public certificates and the configuration files required to document the exercis
 **Lab 02 – Network Traffic Analysis:**
 
 - Challenge 1: Completed
+- Challenge 2: Completed
+
+**Lab 03 – Wireless Security:**
+
+- Challenge 1: Completed with hcxpcapngtool, Hashcat, and TShark
 - Challenge 2: Completed
 
 **Lab 04 – Bluetooth Low Energy:**
