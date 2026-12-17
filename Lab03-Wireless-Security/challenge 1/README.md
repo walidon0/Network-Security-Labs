@@ -12,7 +12,7 @@ Recover the WPA2-Personal passphrase for `Acme-WiFi`, decrypt the captured traff
 - Wireshark/TShark on Windows, to decrypt the WLAN traffic and inspect the HTTP request
 - Capture: `capture-7.pcap`
 
-The capture was processed with the challenge's recommended cracking tools. The supplied Python helper scripts are not part of the documented cracking or decryption procedure.
+The documented workflow uses the challenge's recommended cracking tools and Wireshark/TShark for traffic decryption.
 
 ## 3. WPA2-PSK Background
 

@@ -51,8 +51,6 @@ Network-Security-Labs/
 ├── Lab03-Wireless-Security/
 │   ├── challenge 1/
 │   │   ├── capture-7.pcap
-│   │   ├── crack_wifi.py
-│   │   ├── decrypt_wifi.py
 │   │   └── README.md
 │   └── challenge 2/
 │       ├── capture-7.pcap
