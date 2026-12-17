@@ -2,7 +2,7 @@
 
 This repository contains my implementations and documentation for the Network Security laboratory exercises.
 
-The project focuses on practical network security concepts, including TCP socket programming, HTTP communication, TLS, mutual TLS authentication, HTTP/3, QUIC, Tor hidden services, network traffic analysis, TCP timestamp fingerprinting, and TLS client fingerprinting.
+The project focuses on practical network security concepts, including TCP socket programming, HTTP communication, TLS, mutual TLS authentication, HTTP/3, QUIC, Tor hidden services, network traffic analysis, TCP timestamp fingerprinting, TLS client fingerprinting, and Bluetooth Low Energy (BLE) traffic analysis.
 
 ## Repository Structure
 
@@ -44,6 +44,17 @@ Network-Security-Labs/
 │   │   └── README.md
 │   │
 │   └── challenge 2/
+│       └── README.md
+│
+├── Lab04-Bluetooth-LE/
+│   ├── challenge 1/
+│   │   ├── lab04_challenge1.py
+│   │   ├── capture-7.pcap
+│   │   └── README.md
+│   └── challenge 2/
+│       ├── smartlock.py
+│       ├── test_server.py
+│       ├── capture-7.pcap
 │       └── README.md
 │
 ├── .gitignore
@@ -149,6 +160,22 @@ The analysis focuses on:
 
 [Read Challenge 2 documentation](Lab02-Network-Traffic-Analysis/challenge%202/README.md)
 
+## Lab 04 – Bluetooth Low Energy
+
+This laboratory covers BLE capture analysis and a custom smart-lock command protocol.
+
+### Challenge 1: BLE Traffic Analysis
+
+Analysis of a supplied BLE capture to identify an environmental sensor, extract its GATT notifications, reconstruct its log, and recover the challenge token.
+
+[Read Challenge 1 documentation](Lab04-Bluetooth-LE/challenge%201/README.md)
+
+### Challenge 2: Smart Lock
+
+Analysis of a BLE capture to recover a custom command frame and key, followed by a line-based TCP app emulator that answers fresh lock challenges. The live checker accepted both unlock attempts.
+
+[Read Challenge 2 documentation](Lab04-Bluetooth-LE/challenge%202/README.md)
+
 ## Technologies and Tools
 
 - Python 3
@@ -160,6 +187,7 @@ The analysis focuses on:
 - Network traffic analysis
 - TCP timestamp fingerprinting
 - JA4 TLS fingerprinting
+- Bluetooth Low Energy (BLE)
 - Wireshark and packet analysis
 - Multithreading and synchronization
 - JSON
@@ -194,3 +222,8 @@ Public certificates and the configuration files required to document the exercis
 
 - Challenge 1: Completed
 - Challenge 2: Completed
+
+**Lab 04 – Bluetooth Low Energy:**
+
+- Challenge 1: Completed
+- Challenge 2: Completed (live checker accepted both unlock attempts)
