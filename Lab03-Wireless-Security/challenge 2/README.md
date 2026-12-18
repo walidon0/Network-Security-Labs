@@ -77,7 +77,7 @@ Host: intranet.acme.test
 Content-Type: application/x-www-form-urlencoded
 Content-Length: 64
 
-user=l.ferrari&password=netsec{70eca2ca80d5ef3d005ee0412f0bb273}
+user=l.ferrari&password=netsec{70eca2ca80d5ef3d005ee041}
 ```
 
 ## 7. Flag Recovery
@@ -86,7 +86,7 @@ The password in the recovered login request is the challenge flag:
 
 **Recovered flag:**
 
-`netsec{70eca2ca80d5ef3d005ee0412f0bb273}`
+`netsec{70eca2ca80d5ef3d005ee041}`
 
 ## 8. Reproduction
 

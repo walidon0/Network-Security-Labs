@@ -134,7 +134,7 @@ The reconstructed token was:
 
 The reconstructed token was submitted using the required flag format:
 
-`netsec{7f2e83ac2cc5da1d16cc576dae4f662882244adba8d2fc38}`
+`netsec{7f2e83ac2cc5da1d16cc576dae4f662882244adb}`
 
 **Result: Successfully solved.**
 

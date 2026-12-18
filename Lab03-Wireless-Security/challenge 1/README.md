@@ -80,12 +80,12 @@ With Wireshark installed on Windows, TShark can use the recovered WPA-PWD key to
 TShark showed a POST request at frame 1201 from station `8c:85:90:9c:e0:0c` to `/api/notes`. The exported HTTP body was hexadecimal; interpreting it as ASCII gives:
 
 ```text
-Wi-Fi audit, remember: netsec{81633e18c549f8cab9462eedef7edd0f}
+Wi-Fi audit, remember: netsec{81633e18c549f8cab9462eed}
 ```
 
 ## 7. Flag
 
-`netsec{81633e18c549f8cab9462eedef7edd0f}`
+`netsec{81633e18c549f8cab9462eed}`
 
 ## 8. Security Lesson
 

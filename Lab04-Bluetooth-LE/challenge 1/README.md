@@ -188,7 +188,7 @@ The reconstructed log contained environmental measurements from the meeting room
 
 It also contained the following note:
 
-`2026-11-24T12:13Z MeetingRoom NOTE projector cable missing (Rossi), code netsec{d075079205e3fe55d1aaae2b58747156}`
+`2026-11-24T12:13Z MeetingRoom NOTE projector cable missing (Rossi), code netsec{d075079205e3fe55d1aaae2b}`
 
 The note appears before the 09:00 measurement in the reconstructed output because fragments were ordered by sequence number rather than by their timestamps.
 
@@ -198,7 +198,7 @@ The flag was recovered directly from the reconstructed log.
 
 **Recovered flag:**
 
-`netsec{d075079205e3fe55d1aaae2b58747156}`
+`netsec{d075079205e3fe55d1aaae2b}`
 
 ## 10. Python Implementation
 

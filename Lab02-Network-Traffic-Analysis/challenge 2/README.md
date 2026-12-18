@@ -154,7 +154,7 @@ It contains 48 hexadecimal characters, as required by the challenge.
 
 The reconstructed token was submitted using the required flag format:
 
-`netsec{f4003e07f2e0469d43c6e77cfaf1d18c4ac6c150a4c10e8c}`
+`netsec{f4003e07f2e0469d43c6e77cfaf1d18c4ac6c150}`
 
 **Result: Successfully solved.**
 
